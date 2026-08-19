@@ -182,6 +182,15 @@ export default function Home() {
           <p className="mt-10 text-sm text-slate-500">
             No es consejo financiero. Es consejo caligráfico. 🚀🖊📈
           </p>
+
+          <a
+            href="https://canva.link/y4hoiiepcflnlcu"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-block text-sm text-slate-400 underline underline-offset-4 transition hover:text-white"
+          >
+            Ver presentación original
+          </a>
         </div>
       </section>
     </main>
